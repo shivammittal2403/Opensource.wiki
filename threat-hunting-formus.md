@@ -83,6 +83,7 @@
 1. DarkPro	https://darkpro.net/	
 1. Darkweb Syndicate	Coming soon http://krv4on3wxykre5zqvdoct6nvzsuf3amvucknf53vh5gaz7ebioyeo6id.onion/	
 1. Redface	https://redface.site/
+1. ThreatLabs
 1. https://t.me/SqlDumps
 1. https://leakeddatabases.com/forums/database-dumps.3/
 1. https://t.me/OfficialBaphomet
